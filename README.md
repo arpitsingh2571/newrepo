@@ -1,3 +1,4 @@
 # newrepo
 this is my first repository<br>
-author-arpit singh
+author-arpit singh(chattha)
+
